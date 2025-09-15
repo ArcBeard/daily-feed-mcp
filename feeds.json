@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Neovim Official News",
+    "link": "https://neovim.io/news.xml",
+    "topic": "Neovim"
+  },
+  {
+    "name": "This Week in Neovim",
+    "link": "https://dotfyle.com/this-week-in-neovim/feed.xml",
+    "topic": "Neovim"
+  },
+  {
+    "name": "New Neovim Plugins RSS",
+    "link": "https://yutkat.github.io/new-neovim-plugin-rss/feed.xml",
+    "topic": "Neovim"
+  },
+  {
+    "name": "New Neovim Plugins with Category RSS",
+    "link": "https://yutkat.github.io/new-neovim-plugin-with-category-rss/feed",
+    "topic": "Neovim"
+  },
+  {
+    "name": "OpenAI Blog",
+    "link": "https://openai.com/blog/rss/",
+    "topic": "AI Development"
+  },
+  {
+    "name": "Google AI Blog",
+    "link": "https://ai.googleblog.com/feeds/posts/default",
+    "topic": "AI Development"
+  },
+  {
+    "name": "Microsoft AI Blog",
+    "link": "https://blogs.microsoft.com/ai/feed/",
+    "topic": "AI Development"
+  },
+  {
+    "name": "Machine Learning Mastery",
+    "link": "https://machinelearningmastery.com/blog/feed",
+    "topic": "AI Development"
+  },
+  {
+    "name": "NVIDIA AI Blog",
+    "link": "https://developer.nvidia.com/blog/feed",
+    "topic": "AI Development"
+  },
+  {
+    "name": "TechCrunch AI",
+    "link": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "topic": "AI Development"
+  },
+  {
+    "name": "MarkTechPost",
+    "link": "https://marktechpost.com/feed",
+    "topic": "AI Development"
+  },
+  {
+    "name": "Simon Willison's Weblog",
+    "link": "https://simonwillison.net/atom/everything/",
+    "topic": "AI Development"
+  },
+  {
+    "name": "National Weather Service Salt Lake City",
+    "link": "https://www.weather.gov/slc/rss.xml",
+    "topic": "Utah Weather"
+  },
+  {
+    "name": "KSL Weather",
+    "link": "https://www.ksl.com/weather/rss",
+    "topic": "Utah Weather"
+  },
+  {
+    "name": "Good News Network",
+    "link": "https://www.goodnewsnetwork.org/feed",
+    "topic": "Major Positive News"
+  },
+  {
+    "name": "Positive News",
+    "link": "https://positive.news/feed",
+    "topic": "Major Positive News"
+  },
+  {
+    "name": "Sunny Skyz",
+    "link": "https://feeds.feedburner.com/SunnySkyz",
+    "topic": "Major Positive News"
+  },
+  {
+    "name": "Only Good News Daily",
+    "link": "https://onlygoodnewsdaily.com/blog-feed.xml",
+    "topic": "Major Positive News"
+  },
+  {
+    "name": "Positive Hacker News",
+    "link": "https://garritfra.github.io/positive_hackernews/feed.xml",
+    "topic": "Major Positive News"
+  },
+  {
+    "name": "CleanTechnica",
+    "link": "https://cleantechnica.com/feed",
+    "topic": "Climate Change Technology"
+  },
+  {
+    "name": "TechCrunch Climate",
+    "link": "https://techcrunch.com/category/climate/feed/",
+    "topic": "Climate Change Technology"
+  },
+  {
+    "name": "Greener Ideal Technology",
+    "link": "https://greenerideal.com/news/technology/feed/",
+    "topic": "Climate Change Technology"
+  },
+  {
+    "name": "Tech Xplore Green Energy",
+    "link": "https://techxplore.com/rss-feed/energy-green-tech/",
+    "topic": "Climate Change Technology"
+  },
+  {
+    "name": "NOAA Climate.gov",
+    "link": "https://www.climate.gov/news-features/feed",
+    "topic": "Climate Change Technology"
+  },
+  {
+    "name": "Sandia Climate Change News",
+    "link": "https://www.sandia.gov/news/climate-change/feed/",
+    "topic": "Climate Change Technology"
+  }
+]
